@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main">
+        <div class="players" id="player1">
+            <div class="totalScoreArea">
+                <h3 id="player1Name">Player1</h3>
+                <h1 id="player1TotalScoreUI">0</h1>
+            </div>
+            <div class="currentScoure">
+                <p>Current</p>
+                <h3 id="player1CurrentScoreUI">0</h3>
+            </div>
+        </div>
+        <div class="players" id="player2">
+            <div class="totalScoreArea">
+                <h3 id="player2Name">Player2</h3>
+                <h1 id="player2TotalScoreUI">0</h1>
+            </div>
+
+            <div class="currentScoure">
+                <p>Current</p>
+                <h3 id="player2CurrentScoreUI">0</h3>
+            </div>
+        </div>
+        <div class="center">
+            <button class="newGame" onclick="newGamHandler ()">New Game</button>
+            <div class="diceImage">
+                <img src="/assets/1.png" alt="">
+            </div>
+            <button class="roleDice" onclick="roleDiceHandler()">Role Dice</button>
+            <button class="holdDice" onclick="holdDiceHandler()">Hold Dice</button>
+        </div>
+    </div>    
+
+
+
+
+
+    <script src="app.JS"></script>
+</body>
+</html>

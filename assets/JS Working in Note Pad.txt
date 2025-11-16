@@ -1,0 +1,10 @@
+var player1turn = true
+
+rollDice --> onClick --->>>> Math.random -> 1 - 6  --->> dice image according to our number
+
+currentScoreUI += diceScore
+
+Math.random == 1  --> currentScoreUI = 0    --->>> player1turn = false
+holdDice  -- >> OnClick -->> totalScoreUI += currentScoreUI  --->> currentScoreUI=0 --->> player1turn = false
+
+roleDice  ---->> totalScoreUI >= 100 --->> specific player winner announcement	

@@ -1,0 +1,98 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: content-box;
+}
+
+body {
+    /* background-color: aqua; */
+    background-image: linear-gradient(45deg, #b3282f, #6b3074);
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+#main {
+    width: 70%;
+    height: 80%;
+    background-color: white;
+    display: flex;
+    position: relative;
+}
+
+.players {
+    /* background-color: green; */
+    background-color: #ad6e8d;
+    height: 100%;
+    width: 50%;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+.active {
+    background-color: #d9a3b0;
+}
+
+.currentScoure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 30px;
+    background-color: rgb(193, 48, 86);
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+.totalScoreArea {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+.totalScoreArea h1 {
+    font-size: 80px;
+}
+
+.center {
+    position: absolute;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+ img {
+    height: 150px;
+    width: 150px;
+    justify-items: center;
+    border-radius: 10%;
+ }
+
+ .newGame {
+    background-color: #f6f0f0;
+    border-radius: 20px;
+    text-align: center;
+    padding: 10px 20px;
+ }
+
+ .roleDice {
+    background-color: #f6f0f0;
+    border-radius: 20px;
+    text-align: center;
+    padding: 10px 20px;
+ }
+
+ .holdDice {
+    background-color: #f6f0f0;
+    border-radius: 20px;
+    text-align: center;
+    padding: 10px 20px;
+ }
