@@ -41,6 +41,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     font-size: 30px;
     background-color: rgb(193, 48, 86);
     border-radius: 10px;
@@ -96,3 +97,43 @@ body {
     text-align: center;
     padding: 10px 20px;
  }
+
+ #leaderBoardBtn {
+    position: absolute;
+    right: 0;
+    top: 0;
+    padding: 15px;
+    border-radius: 20px;;
+    text-align: center;
+ }
+
+#leaderBoardModle {
+    background-color: rgba(0, 0, 0, 0.8);
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 999999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#modle {
+    background-color: white;
+   width: 70%;
+   height: 80%;
+   /* opacity: 0.5; */
+}
+
+.modleOff {
+    display: none !important;
+}
+
+ul {
+    background-color: #b3282f;
+    color: white;
+    list-style: none;
+    
+}

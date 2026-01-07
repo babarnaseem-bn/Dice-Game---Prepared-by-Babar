@@ -1,12 +1,16 @@
 console.log("  =====>>> javascript is running")
 
+let leaderBoardArr = JSON.parse(localStorage.getItem('leaderBoard')) || [];
+
 var player1name = prompt("What is Player1 Name?") 
-var player2name = prompt("What is Player2 Name?") 
+// var player1name = "abcd" 
+var player2name = prompt("What is P2ayer1 Name?") 
+// var player2name = "abcd" 
 
 document.querySelector("#player1Name").textContent = player1name;
 document.querySelector("#player2Name").textContent = player2name;
 
-var winnerScore = 15;
+var winnerScore = 50;
 var player1Turn = true
 var player2Turn = false
 var player1Area = document.querySelector('#player1')
@@ -67,6 +71,10 @@ function holdDiceHandler () {
         player1CurrentScoreUI.textContent = 0;
         if (totalScoreplayer1 >= winnerScore) {
             alert(`${player1name} is the winner`);
+            leaderBoardArr.push(`${player1name} won from ${player2name}`)
+            localStorage.setItem("leaderBoard", JSON.stringify(leaderBoardArr));
+
+
             currentScore = 0;
             player1CurrentScoreUI.textContent = 0;
             totalScoreplayer1 = 0;
@@ -84,6 +92,9 @@ function holdDiceHandler () {
         player2CurrentScoreUI.textContent = 0;
         if (totalScoreplayer2 >= winnerScore) {
             alert(`${player2name} is the winner`);
+            leaderBoardArr.push(`${player2name} won from ${player1name}`)
+            localStorage.setItem("leaderboard", JSON.stringify(leaderBoardArr));
+
             currentScore = 0;
             player2CurrentScoreUI.textContent = 0;
             totalScoreplayer2 = 0;
@@ -116,3 +127,28 @@ function newGamHandler() {
     player2TotalScoreUI.textContent = 0;
     player1Turn = true
 }
+
+document.querySelector("#leaderBoardBtn").addEventListener('click', function() {
+    document.querySelector("#leaderBoardModle").classList.toggle('modleOff'); 
+    const leaderBoardStates = JSON.parse(localStorage.getItem("leaderboard"))
+
+    document.querySelector('ul').innerHTML = ''
+
+    leaderBoardStates.forEach(function(record) {
+        const li = document.createElement('li');
+        li.innerText = record
+        document.querySelector('ul').appendChild(li);
+    })
+})
+
+document.querySelector("#leaderBoardModle").addEventListener('click', function(event) {
+   
+       if(event.target.getAttribute('id') != "modle") {
+        event.currentTarget.classList.toggle('modleOff');   
+    }
+})
+
+
+
+
+
